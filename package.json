@@ -1,0 +1,24 @@
+{
+  "name": "discord-bot-verificacao",
+  "version": "1.0.0",
+  "description": "Bot de verificação por indiciação",
+  "main": "./src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "discord",
+    "verificação"
+  ],
+  "author": "Brunno & Jaz47",
+  "license": "ISC",
+  "dependencies": {
+    "@discordjs/rest": "^2.2.0",
+    "discord-api-types": "^0.37.81",
+    "discord.js": "^14.14.1",
+    "dotenv": "^16.4.1",
+    "fs": "^0.0.1-security",
+    "mongoose": "^8.1.1"
+  }
+}
